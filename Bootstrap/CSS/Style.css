@@ -1,0 +1,281 @@
+body{
+    background-image: url(/IMG/lll.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+
+
+
+.fondo-nav{
+    background-color: #271900;
+    width: 100%;
+    margin: 0%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0px;
+   
+
+    z-index:  1000;
+}
+
+.nav-item{
+    margin: 10px 10px;
+    text-decoration: none;
+
+}
+
+.nav-item .nav-link{
+    text-decoration: none;
+    color: bisque;
+    text-transform: uppercase;
+
+}
+
+.nav-item .nav-link:hover{
+    color: black;
+}
+.nav-link:hover{
+    background-color: bisque;
+    border-radius: 5px;
+    transition: 1ms;
+}
+
+
+
+
+#historia-zoo{
+    border: solid 5px rgb(120, 51, 13);
+    background-color: beige;
+    width: 100%;
+    text-align: center;
+    border-radius: 10px;
+    height: 100%;
+    margin: 10px 0px 10px;
+    padding: 1px 5px 2px 5px;
+    text-transform: uppercase;
+    line-height: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.259);
+    
+}
+#historia-zoo h1{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    border: solid 1px rgb(120, 51, 13);
+}
+   
+    
+    
+.costom-row  .col{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.card-group{
+    border:solid 1px purple;
+    background-color:blueviolet;
+}
+.card {
+    border:solid 1px red;
+    background-color:blueviolet;
+    padding-top: 15px;
+    padding-bottom: 15px; 
+}
+.card img{
+   height: 300px;
+   width: 100%;
+   object-fit: cover;
+   border-radius: 5px;
+   border-color:solid  black;
+   background-color: blueviolet;
+}
+.card-title{
+    
+    border: solid 1px purple;
+    background-color: beige;
+    width: 100%;
+    text-align: center;
+    border-radius: 10px;
+    text-transform: uppercase;
+    line-height: 30px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.259);
+}
+
+
+
+#horariosZoo{
+    border: solid 1px rgb(152, 96, 11);
+    background-color: rgb(221, 169, 113);
+    width: 100%;
+    text-align: center;
+    border-radius: 1px;
+    text-transform: uppercase;
+    line-height: 100px;
+    box-shadow: 10px 4px 8px rgba(0, 0, 0, 0.259);
+}
+#horariosZoo h2{
+    font-family: 'Times New Roman', Times, serif;
+    border: solid 2px slategray;
+    
+}
+#horariosZoo p{
+    border: solid 1px slategray;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+#historiaZoo img{
+    height: 30px;
+   width: 100%;
+}
+.col-md-4{
+    height: 100px;
+}
+.footer {
+    background-color: #271900;
+    padding: 20px 0;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer a {
+    color: white;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: #d4d4d4;
+}
+
+.carousel{
+    border: 15px #271900;
+}
+
+.slide {
+    position: relative;
+    box-shadow: 0px 1px 6px rgba(0, 0, 0, 0.64);
+    margin-top: 26px;
+}
+.slide-inner {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: calc( 700px + 3em);
+}
+.slide-open:checked + .slide-item {
+    position: static;
+    opacity: 100;
+}
+.slide-item {
+    position: absolute;
+    opacity: 0;
+    -webkit-transition: opacity 0.6s ease-out;
+    transition: opacity 0.6s ease-out;
+}
+.slide-item img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+.slide-control {
+    background: rgba(0, 0, 0, 0.28);
+    border-radius: 50%;
+    color: #fff;
+    cursor: pointer;
+    display: none;
+    font-size: 40px;
+    height: 40px;
+    line-height: 35px;
+    position: absolute;
+    top: 50%;
+    -webkit-transform: translate(0, -50%);
+    cursor: pointer;
+    -ms-transform: translate(0, -50%);
+    transform: translate(0, -50%);
+    text-align: center;
+    width: 40px;
+    z-index: 10;
+}
+.slide-control.prev {
+    left: 2%;
+}
+.slide-control.next {
+    right: 2%;
+}
+.slide-control:hover {
+    background: rgba(0, 0, 0, 0.8);
+    color: #aaaaaa;
+}
+#slide-1:checked ~ .control-1,
+#slide-2:checked ~ .control-2,
+#slide-3:checked ~ .control-3 {
+    display: block;
+}
+.slide-indicador {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    bottom: 2%;
+    left: 0;
+    right: 0;
+    text-align: center;
+    z-index: 10;
+}
+.slide-indicador li {
+    display: inline-block;
+    margin: 0 5px;
+}
+.slide-circulo {
+    color: #828282;
+    cursor: pointer;
+    display: block;
+    font-size: 35px;
+}
+.slide-circulo:hover {
+    color: #aaaaaa;
+}
+#slide-1:checked ~ .control-1 ~ .slide-indicador 
+     li:nth-child(1) .slide-circulo,
+#slide-2:checked ~ .control-2 ~ .slide-indicador 
+      li:nth-child(2) .slide-circulo,
+#slide-3:checked ~ .control-3 ~ .slide-indicador 
+      li:nth-child(3) .slide-circulo {
+    color: #428bca;
+}
+#titulo {
+    width: 100%;
+    position: absolute;
+    padding: 0px;
+    margin: 0px auto;
+    text-align: center;
+    font-size: 27px;
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Open Sans', sans-serif;
+    z-index: 9999;
+    text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.33), 
+         -1px 0px 2px rgba(255, 255, 255, 0);
+}
+.trabajo1{
+    border: solid 2px brown;
+   
+    background-color: beige;
+    width: 100%;
+    text-align: center;
+    border-radius: 10px;
+    height: 100%;
+    margin: 10px 0px 10px;
+    padding: 1px 5px 2px 5px;
+    text-transform: uppercase;
+    line-height: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.259);
+}
